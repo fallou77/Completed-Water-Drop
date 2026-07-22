@@ -16,7 +16,7 @@ The starter files already include:
 
 ## What You Need to Add
 
-Here’s what you're required to implement to bring the game to life:
+Here’s what you're required to implement to bring the game to life :
 
 ### Game Functionality
 
